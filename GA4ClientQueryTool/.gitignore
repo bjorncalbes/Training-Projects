@@ -1,8 +1,9 @@
 # Environment and credentials
 .env
-credentials/
+credentials/*.json
 *.json
 !clients.json.example
+!credentials/README.md
 
 # Python
 __pycache__/
