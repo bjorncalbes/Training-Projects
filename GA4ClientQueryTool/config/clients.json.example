@@ -1,0 +1,19 @@
+{
+  "clients": [
+    {
+      "name": "Client A - Main Website",
+      "property_id": "123456789",
+      "description": "Primary website for Client A"
+    },
+    {
+      "name": "Client B - E-commerce",
+      "property_id": "987654321",
+      "description": "E-commerce platform for Client B"
+    },
+    {
+      "name": "Client C - Blog",
+      "property_id": "555555555",
+      "description": "Blog site for Client C"
+    }
+  ]
+}
